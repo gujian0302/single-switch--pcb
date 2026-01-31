@@ -5,7 +5,7 @@
 	(uuid "a68b6e0f-8216-472c-bda5-b97cceb3864f")
 	(paper "A4")
 	(title_block
-		(title "Single MX Hotswap (Cherry)")
+		(title "Single MX PCB (Cherry)")
 		(rev "1.6")
 	)
 	(lib_symbols
@@ -927,7 +927,7 @@
 				)
 			)
 		)
-		(property "Footprint" "footprint:MX-Hotswap-17x18mm-charm"
+		(property "Footprint" "footprint:SW_Cherry_MX_PCB_1.00u"
 			(at 99.06 69.85 0)
 			(effects
 				(font
